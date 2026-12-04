@@ -121,6 +121,7 @@
 - [serverless](#serverless)
 - [shell](#shell)
 - [sqlite](#sqlite)
+- [static-site-generator](#static-site-generator)
 - [svelte](#svelte)
 - [swift](#swift)
 - [terminal](#terminal)
@@ -1569,6 +1570,11 @@
 
 - [k1LoW/tbls](https://github.com/k1LoW/tbls) - tbls is a CI-Friendly tool to document a database, written in Go.
 - [jbroadway/elefant](https://github.com/jbroadway/elefant) - Elefant, the refreshingly simple PHP CMS and web framework.
+
+## static-site-generator 
+
+- [gma/nesta](https://github.com/gma/nesta) - File Based CMS and Static Site Generator
+- [jekyll/jekyll](https://github.com/jekyll/jekyll) - :globe_with_meridians: Jekyll is a blog-aware static site generator in Ruby
 
 ## svelte 
 
