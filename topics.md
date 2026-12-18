@@ -1290,7 +1290,6 @@
 - [mauricemach/coffeekup](https://github.com/mauricemach/coffeekup) - Markup as CoffeeScript.
 - [jiangmiao/simple-javascript-indenter](https://github.com/jiangmiao/simple-javascript-indenter) - A vim javascript indent script
 - [toritori0318/vim-redmine](https://github.com/toritori0318/vim-redmine) - Redmine operation from vim
-- [zentooo/p5-test-qunit](https://github.com/zentooo/p5-test-qunit) - QUnit hijacker feat. mozrepl
 - [CakeDC/utils](https://github.com/CakeDC/utils) - Utils Plugin for CakePHP
 - [cramforce/streamie](https://github.com/cramforce/streamie) - An extremely hackable full realtime twitter client
 - [jaredhoyt/cakephp-wizard](https://github.com/jaredhoyt/cakephp-wizard) - Plugin for handling multi-page forms
