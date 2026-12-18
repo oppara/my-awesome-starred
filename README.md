@@ -388,7 +388,6 @@
 - [sproutcore/sproutcore](https://github.com/sproutcore/sproutcore) - JavaScript Application Framework - JS library only
 - [todoist/JavaScript-memory-leak-checker](https://github.com/todoist/JavaScript-memory-leak-checker) - MemoryLeakChecker can check for data structure memory leaks in JavaScript
 - [infews/keydown](https://github.com/infews/keydown) - An HTML5 presentation builder
-- [zentooo/p5-test-qunit](https://github.com/zentooo/p5-test-qunit) - QUnit hijacker feat. mozrepl
 - [cramforce/streamie](https://github.com/cramforce/streamie) - An extremely hackable full realtime twitter client
 - [mathjax/MathJax](https://github.com/mathjax/MathJax) - Beautiful and accessible math in all browsers
 - [mishoo/UglifyJS-old](https://github.com/mishoo/UglifyJS-old) - JavaScript parser / mangler / compressor / beautifier library for NodeJS
@@ -425,7 +424,6 @@
 
 - [shabaraba/vibing.nvim](https://github.com/shabaraba/vibing.nvim) - Neovim plugin for AI-assisted coding: Claude CLI & Codex CLI backends with MCP-powered editor control
 - [izumin5210/dotfiles](https://github.com/izumin5210/dotfiles) - dotfiles for macOS and Codespaces
-- [shuntaka9576/dotfiles](https://github.com/shuntaka9576/dotfiles) - :wrench: Dotfiles for Darwin/NixOS, powered by Nix.
 - [craftzdog/dotfiles](https://github.com/craftzdog/dotfiles) - My personal dotfiles
 - [enoatu/nvim-smartchr](https://github.com/enoatu/nvim-smartchr) - nvim-smartchr is a single-character expansion plugin for Neovim.
 - [wsdjeg/mru.nvim](https://github.com/wsdjeg/mru.nvim) - MRU(Most Recently Used) Files for Neovim
@@ -866,6 +864,7 @@
 - [nekobato/cropanst](https://github.com/nekobato/cropanst) - 黒パンスト
 - [junichikatsu/SocraMetry](https://github.com/junichikatsu/SocraMetry) - デバッグ能力を「鍛える」と「測る」を1つにしたBtoB向けの仕組み。AIは答えではなく段階的な問いを返し、業務を止めずに技術力が育つ。到達度・正答率・成長率を5軸で可視化し、人事評価の客観的な根拠として使える。
 - [tomoki10/vscode-cdk-lsp](https://github.com/tomoki10/vscode-cdk-lsp) - 
+- [shuntaka9576/dotfiles](https://github.com/shuntaka9576/dotfiles) - :wrench: Dotfiles for Darwin/NixOS, powered by Nix.
 - [yuki-yano/zeno.zsh](https://github.com/yuki-yano/zeno.zsh) - zsh fuzzy completion and utility plugin with Deno.
 - [yoshiko-pg/difit](https://github.com/yoshiko-pg/difit) - A lightweight command-line tool that spins up a local web server to display Git commit diffs in a GitHub-like Files changed view
 - [suin/opx](https://github.com/suin/opx) - Simpler 1Password CLI. Auto-finds .env, injects secrets.
